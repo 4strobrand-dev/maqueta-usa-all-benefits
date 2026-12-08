@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USA All Benefits Group – Facebook con Astrobrand</title>
+<style>
+:root{--fb:#1877F2;--bg:#F0F2F5;--ink:#050505;--muted:#65676B;--line:#E4E6EB;--blk:#0B0B0C;--blk2:#17171A;--gold:#D4A843;--gold2:#F3D88A;--fire:#F26A21;--cream:#FBF7EE;--tip:#FFE600}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:radial-gradient(1200px 600px at 20% 0%,#2a2416 0%,#0b0b0c 55%) fixed;font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;color:var(--ink);overflow-x:clip}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+button:focus-visible{outline:3px solid var(--fb);outline-offset:2px}
+img{display:block;max-width:100%}
+.serif{font-family:"Didot","Bodoni 72",Georgia,serif}
+.script{font-family:"Snell Roundhand","Brush Script MT",cursive}
+.layout{display:flex;justify-content:center;gap:36px;padding:28px 16px 60px;align-items:flex-start}
+.phone{width:420px;max-width:100%;background:var(--bg);border-radius:34px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px #3a3220;border:10px solid #050505;position:relative}
+.side{width:390px;position:sticky;top:28px;color:#fff}
+.brandrow{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.brandrow img{width:74px;filter:drop-shadow(0 4px 14px rgba(212,168,67,.35))}
+.brandrow .t{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:700;text-transform:uppercase}
+.side h1{font-size:30px;line-height:1.08;margin:4px 0 8px}
+.side h1 em{font-style:normal;color:var(--gold)}
+.side .by{color:#b9b3a3;font-size:14px;margin-bottom:18px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#1d1b16;border:1px solid #3a3220;border-radius:12px;padding:4px;margin-bottom:12px}
+.seg button{min-height:42px;border-radius:9px;font-weight:700;color:#cfc7b2}
+.seg button.on{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1407}
+.toggle{display:flex;align-items:center;gap:10px;background:#1d1b16;border:1px solid #3a3220;color:#fff;border-radius:12px;padding:10px 14px;width:100%;font-weight:700;min-height:44px}
+.toggle .sw{width:38px;height:22px;border-radius:11px;background:#4a4536;position:relative;flex:none;transition:background .2s}
+.toggle .sw::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}
+body.tips .toggle .sw{background:var(--gold)}body.tips .toggle .sw::after{left:19px}
+.tiplist{list-style:none;margin-top:12px;max-height:calc(100vh - 360px);overflow:auto;scrollbar-width:thin}
+.tiplist li{display:flex;gap:10px;padding:10px 6px;border-top:1px solid #2e2a20;font-size:14px;color:#cfc7b2;cursor:pointer;border-radius:8px}
+.tiplist li:hover{background:#1d1b16}
+.tiplist b{display:block;color:#fff}
+.num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--tip);color:#111;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
+.issues{list-style:none;margin-top:12px}
+.issues li{display:flex;gap:10px;padding:10px 6px;border-top:1px solid #2e2a20;font-size:14px;color:#cfc7b2}
+.issues li::before{content:"✕";flex:none;width:24px;height:24px;border-radius:50%;background:#5b1d17;color:#ff8f80;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
+.issues b{color:#fff}
+body.before .after-only,body:not(.before) .before-only{display:none!important}
+[data-tip]{position:relative}
+.badge{display:none;position:absolute;z-index:6;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:var(--tip);color:#111;font-weight:800;font-size:12px;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+body.tips:not(.before) .badge{display:flex}
+body.tips:not(.before) [data-tip]{outline:3px dashed var(--tip);outline-offset:-3px}
+/* teléfono */
+.status{height:30px;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 24px;font-size:13px;font-weight:700}
+.topbar{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.topbar .t{font-weight:700;font-size:17px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ic{width:36px;height:36px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;flex:none}
+.ic svg{width:20px;height:20px}
+.scroll{height:790px;overflow-y:auto;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.head{background:#fff;padding-bottom:12px;margin-bottom:8px}
+.cover{height:200px;position:relative;overflow:hidden;background:#111}
+.cover img{width:100%;height:100%;object-fit:cover}
+.cover .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,9,.88) 0%,rgba(8,8,9,.55) 45%,rgba(8,8,9,0) 75%);padding:20px 20px;color:#fff;display:flex;flex-direction:column;justify-content:flex-start}
+.cover .k{font-size:22px;color:var(--gold2);line-height:1}
+.cover .h{font-size:22px;font-weight:800;line-height:1.08;margin-top:8px;max-width:220px}
+.cover .s{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-top:10px;font-weight:700}
+.cover.old{background:#fff;display:flex;align-items:center;justify-content:center}
+.cover.old img{width:auto;height:150px;object-fit:contain}
+.avatar{width:116px;height:116px;border-radius:50%;border:4px solid #fff;margin:-58px 0 0 14px;position:relative;z-index:2;background:#fff;box-shadow:0 0 0 2px var(--gold);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.avatar img{width:88%}
+.avatar.old{box-shadow:none;background:#111}
+.pname{padding:8px 16px 0}
+.pname h2{font-size:24px;line-height:1.15;display:flex;align-items:center;gap:6px}
+.pname .meta{color:var(--muted);font-size:14px;margin-top:2px}
+.bio{padding:8px 16px 0;font-size:15px}
+.ctas{display:flex;gap:8px;padding:12px 16px 0}
+.btn{flex:1;min-height:40px;border-radius:8px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px}
+.btn.pri{background:var(--fb);color:#fff}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1407}
+.btn.sec{background:var(--bg)}
+.btn.sq{flex:0 0 44px}
+.tabs{display:flex;gap:4px;padding:12px 12px 0;overflow-x:auto;scrollbar-width:none}
+.tab{flex:none;padding:8px 12px;border-radius:18px;font-weight:700;color:var(--muted);white-space:nowrap;font-size:14px}
+.tab.on{background:#E7F0FD;color:var(--fb)}
+.card{background:#fff;margin-bottom:8px;padding:14px 16px}
+.card h3{font-size:19px;margin-bottom:10px}
+.det li{list-style:none;display:flex;gap:10px;margin-bottom:9px;font-size:15px}
+.hl{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.hl div{flex:none;width:72px;text-align:center;font-size:12px;font-weight:600}
+.hl span{display:block;width:66px;height:66px;margin:0 auto 6px;border-radius:50%;padding:3px;background:conic-gradient(var(--gold),var(--fire),var(--gold))}
+.hl img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.rev{display:flex;gap:12px;align-items:center}
+.stars{color:var(--gold);font-size:22px;letter-spacing:2px;flex:none;white-space:nowrap}
+.oldnote{background:#FDECEA;color:#8a2a1e;font-size:13px;font-weight:600;padding:10px 16px;margin-bottom:8px}
+/* publicaciones */
+.post{background:#fff;margin-bottom:8px}
+.ph{display:flex;gap:10px;padding:12px 16px 8px;align-items:center}
+.ph .av{width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 0 0 1.5px var(--gold);display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden}
+.ph .av img{width:86%}
+.ph .nm{font-weight:700;font-size:15px}
+.ph .tm{color:var(--muted);font-size:13px}
+.pin{color:var(--muted);font-size:13px;padding:10px 16px 0}
+.txt{padding:0 16px 10px;font-size:15px;white-space:pre-line}
+.actions{display:flex;border-top:1px solid var(--line);margin:0 12px;padding:4px 0}
+.actions button{flex:1;min-height:40px;color:var(--muted);font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:6px}
+.actions button.liked{color:var(--fb)}
+.actions svg{width:18px;height:18px}
+.media{position:relative;overflow:hidden;background:#111}
+.media>img{width:100%;height:100%;object-fit:cover}
+.r1{aspect-ratio:1/1}.r45{aspect-ratio:4/5}.r169{aspect-ratio:16/9}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.82) 100%)}
+.shade.top{background:linear-gradient(0deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.75) 100%)}
+.olt{position:absolute;left:20px;right:20px;bottom:20px;color:#fff;z-index:2}
+.olt.top{top:20px;bottom:auto}
+.olt .k{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2);font-weight:800}
+.olt .h{font-size:27px;font-weight:800;line-height:1.05;margin-top:6px}
+.olt .h em{font-style:normal;color:var(--gold2)}
+.olt .s{font-size:15px;opacity:.9;margin-top:6px}
+.chip{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1407;font-weight:800;border-radius:30px;padding:8px 14px;font-size:14px;margin-top:12px}
+.media>img.logomark{position:absolute;top:14px;right:14px;width:56px;height:auto;object-fit:contain;z-index:3;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.frame{position:absolute;inset:10px;border:1.5px solid rgba(243,216,138,.55);border-radius:6px;pointer-events:none;z-index:2}
+/* gráficos diseñados */
+.gd{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:34px 28px;color:#fff;background:radial-gradient(500px 400px at 85% 10%,#3a2d10 0%,#0b0b0c 60%)}
+.gd.cream{background:radial-gradient(500px 400px at 85% 10%,#fff 0%,var(--cream) 60%);color:#1a1407}
+.gd .k{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:10px}
+.gd .h{font-size:31px;font-weight:800;line-height:1.06}
+.gd .h em{font-style:normal;color:var(--gold2)}
+.gd.cream .h em{color:#a87914}
+.gd p{font-size:16px;line-height:1.4;margin-top:10px;opacity:.9}
+.gd .fenix{position:absolute;right:-6px;bottom:-4px;width:46%;border-radius:50% 50% 0 0}
+.gd .fenixc{position:absolute;right:14px;bottom:14px;width:110px;height:110px;border-radius:50%;background:#fff;overflow:hidden;box-shadow:0 0 0 3px var(--gold)}
+.gd .fenixc img{width:100%;height:100%;object-fit:cover;transform:scale(1.15) translateY(6%)}
+.gd .foot{position:absolute;left:28px;bottom:18px;font-size:10px;letter-spacing:2px;color:var(--gold);font-weight:800}
+.gd .badge2{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-weight:800;font-size:13px;border-radius:20px;padding:5px 12px;margin-bottom:12px}
+.myth{background:#5b1d17;color:#ffb3a8}.real{background:#173b25;color:#9be3b3}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:14px 0 4px;max-width:78%}
+.svc span{background:rgba(255,255,255,.07);border:1px solid rgba(212,168,67,.35);border-radius:10px;padding:7px 9px;font-size:12.5px;font-weight:600;line-height:1.25}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.vs div{background:rgba(255,255,255,.07);border:1px solid rgba(212,168,67,.35);border-radius:12px;padding:12px;font-size:13px;line-height:1.35}
+.vs b{display:block;color:var(--gold2);font-size:16px;margin-bottom:6px}
+.vs ul{padding-left:15px}.vs li{margin-bottom:4px}
+/* carrusel */
+.car{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track>.media{flex:0 0 100%;scroll-snap-align:start}
+.cbtn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.95);color:#111;box-shadow:0 2px 8px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700;z-index:4}
+.cbtn.p{left:8px}.cbtn.n{right:8px}
+.dots{display:flex;justify-content:center;gap:5px;padding:10px 0 2px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#c9ccd1}.dots i.on{background:var(--fb)}
+.ccount{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;border-radius:12px;padding:3px 9px;z-index:4}
+/* video */
+.vbtn{display:block;width:100%;text-align:left;cursor:pointer;position:relative}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:3}
+.play span{width:70px;height:70px;border-radius:50%;background:rgba(0,0,0,.5);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;border:2px solid rgba(255,255,255,.85)}
+.play svg{width:30px;height:30px;margin-left:4px;color:#fff}
+.pill2{position:absolute;z-index:3;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:3px 8px}
+.ad{display:flex;align-items:center;gap:10px;background:var(--bg);padding:10px 16px}
+.ad .u{flex:1;font-size:12px;color:var(--muted);text-transform:uppercase}.ad .u b{display:block;color:var(--ink);font-size:15px;text-transform:none}
+.ad .btn{flex:none;padding:0 14px}
+.example{background:#FFF4DC;color:#7a5410;font-size:12px;font-weight:700;padding:6px 16px}
+/* modales */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.stage{position:relative;height:min(88vh,780px);aspect-ratio:9/16;max-width:100%;border-radius:16px;overflow:hidden;background:#0b0b0c;color:#fff}
+.bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:6}
+.bars i{flex:1;height:3px;background:rgba(255,255,255,.35);border-radius:2px;overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff}
+.vtop{position:absolute;top:22px;left:12px;right:12px;display:flex;align-items:center;gap:8px;z-index:6;font-weight:700;font-size:14px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.vtop .av{width:32px;height:32px;border-radius:50%;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.vtop .av img{width:86%}
+.vtop .x{margin-left:auto;width:40px;height:40px;font-size:26px;color:#fff}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.scene.on{opacity:1}
+.scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 3.4s ease-out}
+.scene.on>img{transform:scale(1)}
+.scene .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.1) 35%,rgba(0,0,0,.85) 100%)}
+.scene .bg{position:absolute;inset:0;background:radial-gradient(500px 500px at 80% 10%,#3a2d10 0%,#0b0b0c 60%)}
+.scene .tx{position:absolute;left:24px;right:24px;bottom:120px;transform:translateY(18px);opacity:0;transition:all .6s .15s}
+.scene.on .tx{transform:none;opacity:1}
+.scene .tx.mid{bottom:auto;top:30%}
+.scene .k{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2);font-weight:800;margin-bottom:10px}
+.scene .h{font-size:clamp(26px,5vh,40px);font-weight:800;line-height:1.06}
+.scene .h em{font-style:normal;color:var(--gold2)}
+.scene p{font-size:clamp(15px,2.3vh,18px);margin-top:12px;opacity:.92}
+.scene .fx{position:absolute;right:18px;bottom:118px;width:120px;height:120px;border-radius:50%;background:#fff;overflow:hidden;box-shadow:0 0 0 3px var(--gold);z-index:2}
+.scene .fx img{width:100%;height:100%;object-fit:cover;transform:scale(1.15) translateY(6%)}
+.wave{display:flex;gap:4px;align-items:center;height:60px;margin-top:18px}
+.wave i{width:6px;border-radius:3px;background:var(--gold);animation:w 1s ease-in-out infinite}
+@keyframes w{0%,100%{height:12px}50%{height:56px}}
+.cap{position:absolute;left:16px;right:16px;bottom:62px;z-index:6;font-size:14px;background:rgba(0,0,0,.55);border-radius:10px;padding:8px 12px;text-align:center}
+.vctl{position:absolute;left:12px;right:12px;bottom:14px;display:flex;justify-content:space-between;z-index:6}
+.vctl button{color:#fff;background:rgba(0,0,0,.5);border-radius:20px;padding:6px 14px;font-size:13px;font-weight:700;min-height:36px}
+.navl,.navr{position:absolute;top:70px;bottom:110px;width:40%;z-index:5}
+.navl{left:0}.navr{right:0}
+.sheet{background:#fff;border-radius:16px;width:420px;max-width:100%;max-height:90vh;overflow:auto}
+.sheet .shh{position:relative;height:120px;overflow:hidden}
+.sheet .shh img{width:100%;height:100%;object-fit:cover}
+.sheet .shh button{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:20px}
+.sheet .sb{padding:18px 16px}
+.sheet h4{font-size:20px;margin-bottom:6px}
+.sheet .q{margin-top:16px}
+.sheet label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{border:1px solid #ccd0d5;border-radius:20px;padding:8px 14px;font-size:14px;min-height:38px}
+.opts button.sel{background:#E7F0FD;border-color:var(--fb);color:var(--fb);font-weight:700}
+.sheet input{width:100%;font-size:16px;font-family:inherit;padding:10px 12px;border:1px solid #ccd0d5;border-radius:8px}
+.sheet .fine{font-size:12px;color:var(--muted);margin-top:14px}
+.sheet .sf{padding:0 16px 16px}
+.stepdots{display:flex;gap:6px;margin-bottom:14px}.stepdots i{flex:1;height:4px;border-radius:2px;background:var(--line)}.stepdots i.on{background:var(--fb)}
+.ok{text-align:center;padding:10px 0}
+.ok img{width:120px;margin:0 auto 10px;border-radius:50%}
+.note{font-size:12px;color:var(--muted);text-align:center;padding:14px 16px 24px}
+.mobbar{display:none}
+@media(max-width:900px){
+ body{background:#0b0b0c}.side{display:none}.layout{padding:0}.phone{border:0;border-radius:0;box-shadow:none;width:100%}.scroll{height:auto;overflow:visible}
+ .mobbar{display:flex;gap:8px;position:fixed;bottom:12px;left:12px;right:12px;z-index:20;background:#17171a;border:1px solid #3a3220;border-radius:14px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+ .mobbar .seg{margin:0;flex:1}.mobbar .toggle{width:auto;padding:0 12px}
+}
+@media(prefers-reduced-motion:reduce){.scene,.scene>img,.scene .tx,.wave i{transition:none;animation:none}}
+</style>
+</head>
+<body>
+<div class="layout">
+  <div class="phone">
+    <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="topbar">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg></div>
+      <div class="t"><span class="after-only">USA All Benefits Group</span><span class="before-only">USA ALL Benefits</span></div>
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
+    </div>
+    <div class="scroll" id="scroll">
+      <div class="head">
+        <div class="cover after-only" data-tip="2">
+          <img src="img/familia.jpg" alt="Familia latina en el porche de su casa al atardecer">
+          <div class="ov"><div class="k script">Pensando en tu futuro</div><div class="h">Protegemos a las familias latinas de Texas</div></div>
+        </div>
+        <div class="cover old before-only"><img src="img/logo.png" alt="Logo"></div>
+        <div class="avatar after-only" data-tip="2"><img src="img/logo.png" alt="Logo USA All Benefits Group"></div>
+        <div class="avatar old before-only"><img src="img/logo.png" alt="Logo"></div>
+        <div class="pname" data-tip="1">
+          <h2><span class="after-only">USA All Benefits Group</span><span class="before-only">USA ALL Benefits</span></h2>
+          <div class="meta"><b style="color:var(--ink)">660</b> seguidores · <span class="after-only">@usallbenefitsgroup</span><span class="before-only">124 seguidos</span></div>
+        </div>
+        <div class="bio after-only" data-tip="4">🛡️ Seguros de vida y salud · Retiro · 📊 Taxes y negocios · 🏡 Bienes raíces y crédito · ⚖️ Trámites migratorios · 🎓 Academia<br>📍 Houston, TX · Todo en español, en un solo lugar<br>🔥 Pensando en tu futuro</div>
+        <div class="bio before-only">🛡️ Seguros y protección financiera | 💰 Inversiones y ahorro | 🏡 Bienes raíces y crédito | 📊 Impuestos y negocios | ⚖️ Trámites migratorios. ✨ Protegemos tu presente, construimos tu futuro.</div>
+        <div class="ctas after-only" data-tip="3">
+          <button class="btn gold" data-form>📅 Agendar asesoría gratis</button>
+          <button class="btn sec sq">💬</button>
+          <button class="btn sec sq">•••</button>
+        </div>
+        <div class="ctas before-only">
+          <button class="btn sec">👍 Me gusta</button>
+          <button class="btn sec">💬 Mensaje</button>
+          <button class="btn sec sq">•••</button>
+        </div>
+        <div class="tabs"><span class="tab on">Publicaciones</span><span class="tab">Información</span><span class="tab">Reels</span><span class="tab">Opiniones</span><span class="tab">Fotos</span></div>
+      </div>
+
+      <div class="card after-only" data-tip="5">
+        <h3>Destacadas</h3>
+        <div class="hl">
+          <div><span><img src="img/familia.jpg" alt=""></span>Seguros</div>
+          <div><span><img src="img/escritorio.jpg" alt=""></span>Taxes</div>
+          <div><span><img src="img/asesoria.jpg" alt=""></span>Asesorías</div>
+          <div><span><img src="img/womenclub.jpg" alt=""></span>Women Club</div>
+          <div><span><img src="img/clase.jpg" alt=""></span>Academia</div>
+          <div><span><img src="img/equipo.jpg" alt=""></span>Equipo</div>
+        </div>
+      </div>
+
+      <div class="card after-only" data-tip="6">
+        <h3>Opiniones</h3>
+        <div class="rev"><div class="stars">★★★★★</div><div style="font-size:14px;color:var(--muted)">Campaña de reseñas: cada cliente atendido recibe un enlace para opinar.</div></div>
+        <button class="btn sec" style="width:100%;margin-top:12px">¿Recomiendas USA All Benefits Group?</button>
+      </div>
+      <div class="card before-only"><h3>Opiniones</h3><p style="color:var(--muted)">Aún sin calificación (0 opiniones)</p></div>
+      <div class="oldnote before-only">Hoy: publican con frecuencia, pero sin una línea visual, sin un mensaje principal y sin un camino claro para agendar.</div>
+
+      <div id="feed" class="after-only"></div>
+      <p class="note">Maqueta de propuesta de Astrobrand para USA All Benefits Group. Fotos reales de su equipo e imágenes creadas con IA. Textos de ejemplo, sujetos a su aprobación.</p>
+    </div>
+  </div>
+
+  <aside class="side">
+    <div class="brandrow"><img src="img/logo.png" alt=""><div><div class="t">Propuesta Astrobrand</div><div style="color:#b9b3a3;font-size:13px">Para Walter Herrera · Dic. 2026</div></div></div>
+    <h1>Su Facebook, <em>en otro nivel.</em></h1>
+    <p class="by">Cambie entre “Hoy” y “Con Astrobrand”, abra los videos, deslice los carruseles y pruebe el formulario de asesoría.</p>
+    <div class="seg" id="seg"><button data-v="before">Hoy</button><button data-v="after" class="on">Con Astrobrand</button></div>
+    <div class="after-only">
+      <button class="toggle" id="toggle"><span class="sw"></span>Mostrar las mejoras en la página</button>
+      <ol class="tiplist" id="tiplist"></ol>
+    </div>
+    <ul class="issues before-only">
+      <li><span><b>Nombre distinto en cada red</b> “USA ALL Benefits”, “txallbenefitsgroup”, “Pensando en tu Futuro”.</span></li>
+      <li><span><b>Biografía como lista de temas</b> no dice dónde están, en qué idioma ni cómo empezar.</span></li>
+      <li><span><b>Sin botón para agendar</b> el visitante tiene que escribir y esperar.</span></li>
+      <li><span><b>0 opiniones</b> en un negocio donde la confianza lo es todo.</span></li>
+      <li><span><b>Portada sin mensaje</b> no dice qué hacen ni para quién.</span></li>
+      <li><span><b>Fotos valiosas sin aprovechar</b> asesorías, academia, Women Club y equipo.</span></li>
+    </ul>
+  </aside>
+</div>
+<div class="mobbar"><div class="seg" id="seg2"><button data-v="before">Hoy</button><button data-v="after" class="on">Con Astrobrand</button></div><button class="toggle" id="toggle2"><span class="sw"></span></button></div>
+
+<div class="modal" id="vmodal" role="dialog" aria-modal="true" aria-label="Video"><div class="stage" id="stage"></div></div>
+<div class="modal" id="fmodal" role="dialog" aria-modal="true" aria-label="Formulario de asesoría"><div class="sheet" id="sheet"></div></div>
+
+<script>
+{
+const IMG = {logo:'img/logo.png', fenix:'img/fenix.png', familia:'img/familia.jpg', iul:'img/iul.jpg', mitos:'img/mitos.jpg', asesoria:'img/asesoria.jpg', asesoria2:'img/asesoria2.jpg', womenclub:'img/womenclub.jpg', clase:'img/clase.jpg', seminario:'img/seminario.jpg', equipo:'img/equipo.jpg', fiesta:'img/fiesta.jpg', grabacion:'img/grabacion.jpg', escritorio:'img/escritorio.jpg'};
+const TIPS = [
+  ['Un solo nombre en todas las redes','“USA All Benefits Group” y el mismo usuario en Facebook, Instagram, TikTok y YouTube.'],
+  ['Portada con mensaje + su logo','Foto emocional, su frase “Pensando en tu futuro” y para quién trabajan.'],
+  ['Botón dorado: Agendar asesoría','El visitante agenda en un clic, sin escribir ni esperar.'],
+  ['Biografía clara y ordenada','Todos sus servicios en una lectura, con ciudad, idioma y su frase.'],
+  ['Historias destacadas','Seguros, taxes, asesorías, Women Club, Academia y equipo, siempre visibles.'],
+  ['Campaña de opiniones','Cada cliente atendido recibe un enlace para dejar su reseña.'],
+  ['El fénix como protagonista','Su mascota guía cada tema: cercana, memorable y propia.'],
+  ['Anuncio con formulario que filtra','Leads con edad, estado e interés antes de la llamada.'],
+  ['Fotos reales con marco de marca','Sus asesorías y eventos, con una línea visual dorada y consistente.'],
+  ['Carruseles educativos','Mitos y explicaciones que se guardan y se comparten.'],
+  ['Clips del programa de radio','Los 1,500 programas se vuelven videos cortos.'],
+  ['Comunidad: Women Club y Academia','Contenido que muestra que son más que una aseguradora.']
+];
+const lg = '<img class="logomark" src="'+IMG.logo+'" alt="">';
+const fx = '<div class="fenixc"><img src="'+IMG.fenix+'" alt=""></div>';
+const ph = (src, cls, inner, extra) => '<div class="media '+cls+'"><img src="'+src+'" alt="">'+(extra||'')+inner+'</div>';
+const gd = (cls, inner, ratio) => '<div class="media '+(ratio||'r1')+'"><div class="gd '+cls+'">'+inner+'<div class="foot">USA ALL BENEFITS GROUP</div></div></div>';
+
+const VIDEOS = {
+  iul:{dur:'0:58', scenes:[
+    {img:'iul', k:'Seguro de vida indexado', h:'¿Qué es un <em>IUL</em>?', p:'Te lo explico en 60 segundos.'},
+    {bg:1, fx:1, k:'Paso 1', h:'Protege a tu <em>familia</em>…', p:'Es un seguro de vida.'},
+    {img:'familia', k:'Paso 2', h:'…y acumula un <em>ahorro</em> para tu futuro.'},
+    {bg:1, fx:1, k:'Paso 3', h:'Crece ligado a un índice como el <em>S&amp;P 500</em>.', p:'Sin invertir directamente en la bolsa.'},
+    {img:'iul', k:'Paso 4', h:'Si el índice cae, te protege un <em>piso</em>.', p:'Cuando sube, ganas hasta un límite.'},
+    {img:'asesoria', k:'¿Es para ti?', h:'Agenda tu asesoría <em>gratis</em>', p:'En español, en Houston o por Zoom.', cta:'Agendar asesoría'}
+  ], cap:['Narrado por el fénix · subtítulos en español','','','','Los beneficios dependen de cada póliza.','']},
+  radio:{dur:'0:52', scenes:[
+    {img:'grabacion', k:'Voces de Conciencia Radio', h:'¿Cuánto necesitas para <em>retirarte</em> en EE. UU.?', wave:1},
+    {bg:1, fx:1, k:'Clip del programa', h:'Un tema de cada programa, en <em>un minuto</em>.', wave:1},
+    {img:'seminario', k:'Programa completo', h:'Escúchalo en YouTube', p:'@vocesdeconcienciaradio', cta:'Ver en YouTube'}
+  ], cap:['Fragmento real del programa con subtítulos','','']},
+  academia:{dur:'0:40', scenes:[
+    {img:'clase', k:'Academia UABG', h:'Conviértete en <em>agente de seguros</em>', p:'Curso de licencia en español.'},
+    {img:'seminario', k:'Clases presenciales', h:'Aprende con <em>expertos</em> en Houston'},
+    {img:'equipo', k:'Únete al equipo', h:'Crece con <em>USA All Benefits</em>', cta:'Quiero información'}
+  ], cap:['Video con fotos reales de sus clases','','']}
+};
+
+const POSTS = [
+  {pinned:1, tip:7, time:'Fijado', text:'Todo lo que tu familia necesita para crecer en EE. UU., en un solo lugar y en español. 🔥\nSeguros, retiro, taxes, bienes raíces, trámites y más.\n👉 Agenda tu asesoría gratis en el botón dorado.', media: gd('', '<div class="k">Bienvenido a USA All Benefits Group</div><div class="h">Todo para tu futuro, <em>en un solo lugar</em>.</div><div class="svc"><span>🛡️ Seguros de vida y salud</span><span>🌅 Retiro y ahorro</span><span>📊 Taxes y negocios</span><span>🏡 Bienes raíces y crédito</span><span>⚖️ Trámites migratorios</span><span>🎓 Academia de seguros</span></div><div class="chip">Agenda tu asesoría gratis</div>'+fx)},
+  {tip:8, sponsored:1, time:'Patrocinado', text:'¿Tu familia estaría protegida si mañana faltas? 💛\nTe ayudamos a elegir el seguro de vida que encaja con tu familia y tu presupuesto.\nResponde 4 preguntas y un asesor te llama hoy.', media: ph(IMG.familia,'r45','<div class="shade"></div><div class="olt"><div class="k">Asesoría gratis · en español</div><div class="h">Tu familia, <em>protegida</em>.<br>Tu futuro, <em>en buenas manos</em>.</div><div class="chip">Responde 4 preguntas →</div></div>', lg)},
+  {tip:10, time:'3 h', text:'¿Cuál de estos mitos creías tú? 👀 Desliza y descubre la realidad 👉\nGuárdalo y compártelo con alguien que lo necesite.', carousel:[
+    'MITOS',
+    gd('', '<span class="badge2 myth">✕ MITO 1</span><div class="h">“Solo sirve cuando te mueres.”</div><span class="badge2 real" style="margin-top:16px">✓ REALIDAD</span><p>Algunos planes también acumulan un ahorro que puedes usar en vida.</p>'+fx),
+    gd('', '<span class="badge2 myth">✕ MITO 2</span><div class="h">“Es carísimo.”</div><span class="badge2 real" style="margin-top:16px">✓ REALIDAD</span><p>Hay planes para distintos presupuestos. Depende de tu edad y tu salud.</p>'+fx),
+    gd('', '<span class="badge2 myth">✕ MITO 3</span><div class="h">“Soy joven, no lo necesito.”</div><span class="badge2 real" style="margin-top:16px">✓ REALIDAD</span><p>Mientras más joven empiezas, menos pagas.</p>'+fx),
+    gd('', '<span class="badge2 myth">✕ MITO 4</span><div class="h">“Es solo para ciudadanos.”</div><span class="badge2 real" style="margin-top:16px">✓ REALIDAD</span><p>Algunas aseguradoras aceptan clientes con ITIN. Pregúntanos por tu caso.</p>'+fx),
+    gd('cream', '<span class="badge2 myth">✕ MITO 5</span><div class="h">“Con el seguro del trabajo me basta.”</div><span class="badge2 real" style="margin-top:16px">✓ REALIDAD</span><p>Si cambias de empleo, normalmente lo pierdes.</p><div class="chip">Agenda tu asesoría gratis</div>'+fx)
+  ]},
+  {tip:9, time:'Ayer', text:'Así se ve una asesoría con nosotros: sin prisa, en español y pensando en tu futuro. 🤝\n¿Tienes dudas sobre tu retiro o tu seguro de vida? Ven a vernos en 800 Wilcrest Dr, Houston.', media: ph(IMG.asesoria,'r45','<div class="shade"></div><div class="frame"></div><div class="olt"><div class="k">Asesorías personalizadas</div><div class="h">Tu plan, <em>a tu medida</em>.</div><div class="s">Sin costo · En español · Houston y Zoom</div></div>', lg)},
+  {tip:11, time:'2 d', text:'🎙️ Del programa de esta semana de Voces de Conciencia Radio: ¿ya sabes cuánto necesitas para tu retiro?', video:'radio', poster: ph(IMG.grabacion,'r45','<div class="shade"></div><div class="olt"><div class="k">🎙️ Voces de Conciencia Radio</div><div class="h">¿Cuánto necesitas para <em>retirarte</em>?</div></div>', lg)},
+  {tip:10, time:'3 d', text:'¿Has escuchado del IUL? 🤔 Es una de las opciones de retiro que te explicamos en asesoría. Nuestro fénix te lo cuenta en 60 segundos, sin tecnicismos.', video:'iul', poster:ph(IMG.iul,'r169','')},
+  {tip:12, time:'4 d', text:'💪🌸 UABG Women Club: un espacio para mujeres que buscan crecimiento, comunidad y finanzas sanas.\nEste mes: finanzas personales para emprendedoras. ¡Cupos limitados!', media: ph(IMG.womenclub,'r45','<div class="shade"></div><div class="frame"></div><div class="olt"><div class="k">UABG Women Club</div><div class="h">Mujeres que <em>construyen</em> su futuro</div><div class="chip">Reserva tu cupo</div></div>', lg)},
+  {tip:12, time:'5 d', text:'¿Quieres trabajar en seguros? 🎓 Nuestra Academia te prepara para tu licencia, en español y con clases presenciales en Houston.', video:'academia', poster: ph(IMG.clase,'r45','<div class="shade"></div><div class="olt"><div class="k">Academia UABG</div><div class="h">Conviértete en <em>agente de seguros</em></div></div>', lg)},
+  {tip:9, time:'1 sem', text:'🎄✨ Cerramos el 2026 en familia. Gracias a cada cliente y a cada miembro de este gran equipo por un año increíble. ¡Vamos por más en 2027! 🔥', carousel:[ph(IMG.fiesta,'r45','<div class="shade"></div><div class="frame"></div><div class="olt"><div class="k">Fiesta de fin de año</div><div class="h">Gracias por un <em>2026</em> increíble</div></div>', lg), ph(IMG.equipo,'r45','<div class="shade"></div><div class="frame"></div><div class="olt"><div class="k">Nuestro equipo</div><div class="h">Un equipo, <em>una familia</em></div></div>', lg), ph(IMG.seminario,'r45','<div class="shade"></div><div class="frame"></div><div class="olt"><div class="k">Eventos 2026</div><div class="h">Eventos para <em>la comunidad</em></div></div>', lg)], exampleNote:''},
+  {tip:7, time:'1 sem', text:'📊 La temporada de taxes 2027 abre en enero. Agenda tu cita con tiempo y llega con tus documentos listos. ¡Te ayudamos con tu declaración personal o de negocio!', media: gd('cream', '<div class="k">Temporada de taxes 2027</div><div class="h">Prepárate <em>desde ahora</em></div><p>Declaraciones personales y de negocio, en español.</p><div class="chip">Agenda tu cita</div>'+fx)}
+];
+
+const ICON = {like:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4v-9h3zm0 0l4-8a2 2 0 012 2v4h5.5a2 2 0 012 2.3l-1.2 6.7a2 2 0 01-2 1.7H7"/></svg>', com:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 01-11.8 7L4 20l1.1-4.5A8 8 0 1121 12z"/></svg>', sh:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 5l7 7-7 7M21 12H9a6 6 0 00-6 6"/></svg>', play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg>'};
+const badge = n => '<span class="badge">'+n+'</span>';
+const avatar = '<div class="av"><img src="'+IMG.logo+'" alt=""></div>';
+const MITOS_COVER = IMG.mitos.indexOf('{{') === 0 || !IMG.mitos ? gd('', '<div class="k">Desliza →</div><div class="h"><em>5 mitos</em> del seguro de vida</div><p>Y lo que realmente pasa.</p>'+fx) : '<div class="media r1" style="background:radial-gradient(400px 300px at 50% 100%,#3a2d10,#0b0b0c 70%)"><img src="'+IMG.mitos+'" alt="5 mitos del seguro de vida" style="height:auto;object-fit:contain;margin-top:14%"><div class="olt" style="text-align:center"><div class="chip">Desliza y descubre la realidad →</div></div></div>';
+
+document.getElementById('feed').innerHTML = POSTS.map(p => {
+  let media = '';
+  if (p.video) media = '<button class="vbtn" data-video="'+p.video+'" aria-label="Reproducir video">'+p.poster.replace('</div>'+'', '</div>')+'</button>';
+  else if (p.carousel) { const items = p.carousel.map(x => x === 'MITOS' ? MITOS_COVER : x);
+    media = '<div class="car"><span class="ccount">1/'+items.length+'</span><button class="cbtn p" aria-label="Anterior">‹</button><div class="track">'+items.join('')+'</div><button class="cbtn n" aria-label="Siguiente">›</button></div><div class="dots">'+items.map((_,j)=>'<i'+(j?'':' class="on"')+'></i>').join('')+'</div>'; }
+  else media = p.media;
+  if (p.video) media = media.replace('</button>', '<span class="play"><span>'+ICON.play+'</span></span><span class="pill2" style="top:12px;left:12px">▶ Reel</span><span class="pill2" style="top:12px;right:'+(p.pinned?'12px':'80px')+'">'+VIDEOS[p.video].dur+'</span></button>');
+  const ad = p.sponsored ? '<div class="ad"><div class="u">Asesoría gratis en español<b>Protege a tu familia y tu futuro</b></div><button class="btn pri" data-form>Más información</button></div>' : '';
+  return '<article class="post" data-tip="'+p.tip+'">'+badge(p.tip)+(p.pinned?'<div class="pin">📌 Publicación fijada</div>':'')
+   +'<div class="ph">'+avatar+'<div><div class="nm">USA All Benefits Group</div><div class="tm">'+p.time+' · 🌎</div></div></div>'
+   +'<div class="txt">'+p.text+'</div>'+media+ad
+   +'<div class="actions"><button data-like>'+ICON.like+'Me gusta</button><button>'+ICON.com+'Comentar</button><button>'+ICON.sh+'Compartir</button></div></article>';
+}).join('');
+
+/* Badges de cabecera */
+document.querySelectorAll('.head [data-tip], .card[data-tip]').forEach(el => { if (!el.querySelector(':scope > .badge')) el.insertAdjacentHTML('beforeend', badge(el.dataset.tip)); });
+
+/* Hoy / Con Astrobrand */
+const setView = v => { document.body.classList.toggle('before', v === 'before'); document.querySelectorAll('.seg button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); document.getElementById('scroll').scrollTop = 0; };
+document.querySelectorAll('.seg').forEach(s => s.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setView(b.dataset.v); }));
+
+/* Mejoras */
+const tl = document.getElementById('tiplist');
+tl.innerHTML = TIPS.map((t,i) => '<li data-n="'+(i+1)+'"><span class="num">'+(i+1)+'</span><span><b>'+t[0]+'</b>'+t[1]+'</span></li>').join('');
+const flip = () => document.body.classList.toggle('tips');
+document.getElementById('toggle').addEventListener('click', flip);
+document.getElementById('toggle2').addEventListener('click', () => { setView('after'); flip(); });
+tl.addEventListener('click', e => { const li = e.target.closest('li'); if (!li) return; document.body.classList.add('tips'); const el = document.querySelector('.phone [data-tip="'+li.dataset.n+'"]'); if (el) el.scrollIntoView({behavior:'smooth', block:'center'}); });
+
+document.addEventListener('click', e => { const b = e.target.closest('[data-like]'); if (b) b.classList.toggle('liked'); });
+
+/* Carruseles */
+document.querySelectorAll('.car').forEach(car => {
+  const tr = car.querySelector('.track'), dots = car.nextElementSibling.querySelectorAll('i'), cnt = car.querySelector('.ccount'), n = dots.length, pb = car.querySelector('.p'), nb = car.querySelector('.n');
+  const idx = () => Math.round(tr.scrollLeft / tr.clientWidth);
+  const go = d => tr.scrollTo({left: Math.max(0, Math.min(n-1, idx()+d)) * tr.clientWidth, behavior:'smooth'});
+  const upd = () => { const i = idx(); dots.forEach((d,j) => d.classList.toggle('on', j===i)); cnt.textContent = (i+1)+'/'+n; pb.style.visibility = i ? 'visible' : 'hidden'; nb.style.visibility = i < n-1 ? 'visible' : 'hidden'; };
+  pb.addEventListener('click', () => go(-1)); nb.addEventListener('click', () => go(1));
+  tr.addEventListener('scroll', upd, {passive:true}); upd();
+  tr.tabIndex = 0; tr.addEventListener('keydown', e => { if (e.key==='ArrowRight') go(1); if (e.key==='ArrowLeft') go(-1); });
+});
+
+/* Video */
+const vm = document.getElementById('vmodal'), stage = document.getElementById('stage');
+let raf = null, cur = 0, vid = null, paused = false, t0 = 0, el = 0;
+const MS = 3400;
+function openVideo(key){
+  vid = VIDEOS[key]; paused = false;
+  stage.innerHTML = '<div class="bars">'+vid.scenes.map(()=>'<i><b></b></i>').join('')+'</div>'
+   +'<div class="vtop"><span class="av"><img src="'+IMG.logo+'" alt=""></span>USA All Benefits Group<button class="x" aria-label="Cerrar">×</button></div>'
+   + vid.scenes.map(s => '<div class="scene">'+(s.img?'<img src="'+IMG[s.img]+'" alt=""><div class="sh"></div>':'<div class="bg"></div>')+(s.fx?'<div class="fx"><img src="'+IMG.fenix+'" alt=""></div>':'')
+     +'<div class="tx'+(s.img==='iul'&&!s.p?' mid':'')+'"><div class="k">'+s.k+'</div><div class="h">'+s.h+'</div>'+(s.p?'<p>'+s.p+'</p>':'')+(s.wave?'<div class="wave">'+Array.from({length:18},(_,i)=>'<i style="animation-delay:'+(i*.07).toFixed(2)+'s"></i>').join('')+'</div>':'')+(s.cta?'<button class="chip" data-form>'+s.cta+' →</button>':'')+'</div></div>').join('')
+   +'<div class="cap" id="cap"></div><button class="navl" aria-label="Anterior"></button><button class="navr" aria-label="Siguiente"></button>'
+   +'<div class="vctl"><button id="pp">❚❚ Pausa</button><button id="rs">↺ Repetir</button></div>';
+  vm.classList.add('on'); show(0);
+}
+function show(i){
+  cur = i; el = 0; t0 = performance.now();
+  stage.querySelectorAll('.scene').forEach((s,j) => s.classList.toggle('on', j===i));
+  stage.querySelectorAll('.bars b').forEach((b,j) => b.style.width = j < i ? '100%' : '0');
+  const c = stage.querySelector('#cap'), t = vid.cap[i] || ''; c.textContent = t; c.style.display = t ? 'block' : 'none';
+  cancelAnimationFrame(raf);
+  const step = now => {
+    if (!paused) el = now - t0;
+    const b = stage.querySelectorAll('.bars b')[cur]; if (b) b.style.width = Math.min(100, el/MS*100)+'%';
+    if (!paused && el >= MS) { if (cur < vid.scenes.length-1) return show(cur+1); paused = true; const pp = stage.querySelector('#pp'); if (pp) pp.textContent = '▶ Reproducir'; }
+    raf = requestAnimationFrame(step);
+  };
+  raf = requestAnimationFrame(step);
+}
+function closeVideo(){ cancelAnimationFrame(raf); vm.classList.remove('on'); stage.innerHTML = ''; }
+stage.addEventListener('click', e => {
+  if (e.target.closest('.x')) return closeVideo();
+  if (e.target.closest('.navr')) return show(Math.min(vid.scenes.length-1, cur+1));
+  if (e.target.closest('.navl')) return show(Math.max(0, cur-1));
+  if (e.target.closest('#rs')) { paused = false; stage.querySelector('#pp').textContent = '❚❚ Pausa'; return show(0); }
+  const pp = e.target.closest('#pp'); if (pp) {
+    if (paused) { paused = false; pp.textContent = '❚❚ Pausa'; if (cur === vid.scenes.length-1 && el >= MS) return show(0); t0 = performance.now() - el; }
+    else { paused = true; pp.textContent = '▶ Reproducir'; } }
+});
+vm.addEventListener('click', e => { if (e.target === vm) closeVideo(); });
+document.addEventListener('click', e => { const v = e.target.closest('[data-video]'); if (v) openVideo(v.dataset.video); });
+
+/* Formulario */
+const fm = document.getElementById('fmodal'), sheet = document.getElementById('sheet');
+const QS = [['¿Qué edad tienes?',['18–30','31–45','46–60','61 o más']],['¿En qué estado vives?',['Texas','Florida','California','Otro estado']],['¿En qué te podemos ayudar?',['Seguro de vida o salud','Retiro y ahorro','Taxes o negocio','Bienes raíces o crédito','Trámites migratorios','Academia de seguros']],['¿Cuándo prefieres que te llamemos?',['Mañana','Tarde','Noche']]];
+let fs = 0, ans = [];
+function renderForm(){
+  const dots = '<div class="stepdots">'+[0,1,2,3,4,5].map(i=>'<i'+(i<=fs?' class="on"':'')+'></i>').join('')+'</div>';
+  let body = '', foot = '';
+  if (fs === 0) { body = '<h4>Agenda tu asesoría gratis</h4><p style="color:var(--muted)">Responde 4 preguntas rápidas y un asesor de USA All Benefits Group te llama hoy, en español.</p>'; foot = '<button class="btn pri" style="width:100%" data-next>Empezar</button>'; }
+  else if (fs <= QS.length) { const q = QS[fs-1]; body = '<div class="q"><label>'+q[0]+'</label><div class="opts">'+q[1].map(o=>'<button'+(ans[fs-1]===o?' class="sel"':'')+' data-opt="'+o+'">'+o+'</button>').join('')+'</div></div>'; foot = ans[fs-1] ? '<button class="btn pri" style="width:100%" data-next>Continuar</button>' : '<button class="btn sec" style="width:100%" disabled>Elige una opción</button>'; }
+  else if (fs === QS.length+1) { body = '<h4>¿Cómo te contactamos?</h4><div class="q"><label for="fn">Nombre</label><input id="fn" autocomplete="off" placeholder="Nombre y apellido"></div><div class="q"><label for="ft">Teléfono</label><input id="ft" inputmode="tel" autocomplete="off" placeholder="(281) 000-0000"></div><p class="fine">Maqueta de demostración: los datos no se envían a ningún lado.</p>'; foot = '<button class="btn pri" style="width:100%" data-next>Enviar</button>'; }
+  else { body = '<div class="ok"><img src="'+IMG.fenix+'" alt=""><h4>¡Listo! 🔥</h4><p style="color:var(--muted)">Un asesor te llamará en los próximos minutos.<br><br><b style="color:var(--ink)">En la vida real</b>, este lead le llega al instante al equipo por WhatsApp o CRM, con todas sus respuestas.</p></div>'; foot = '<button class="btn sec" style="width:100%" data-close>Cerrar</button>'; }
+  sheet.innerHTML = '<div class="shh"><img src="'+IMG.familia+'" alt=""><button data-close aria-label="Cerrar">×</button></div><div class="sb">'+dots+body+'</div><div class="sf">'+foot+'</div>';
+}
+document.addEventListener('click', e => { if (e.target.closest('[data-form]')) { if (vm.classList.contains('on')) closeVideo(); fs = 0; ans = []; renderForm(); fm.classList.add('on'); } });
+sheet.addEventListener('click', e => {
+  const o = e.target.closest('[data-opt]'); if (o) { ans[fs-1] = o.dataset.opt; renderForm(); return; }
+  if (e.target.closest('[data-next]')) { fs++; renderForm(); return; }
+  if (e.target.closest('[data-close]')) fm.classList.remove('on');
+});
+fm.addEventListener('click', e => { if (e.target === fm) fm.classList.remove('on'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeVideo(); fm.classList.remove('on'); }
+  if (vm.classList.contains('on')) { if (e.key==='ArrowRight') show(Math.min(vid.scenes.length-1, cur+1)); if (e.key==='ArrowLeft') show(Math.max(0, cur-1)); } });
+}
+</script>
+</body>
+</html>
